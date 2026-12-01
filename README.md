@@ -19,6 +19,10 @@ La app requiere `EXPO_PUBLIC_API_URL` y `EXPO_PUBLIC_API_APP_TOKEN`. Expo incluy
 
 La sesión se almacena en SecureStore en Android/iOS. Mantén `.env.local` fuera del control de versiones.
 
+## Administración
+
+Las cuentas `ADMIN` usan el panel para gestionar el inventario, recibir préstamos y administrar usuarios. Inventario, Recepción y Usuarios se muestran como secciones independientes. El formulario de material limita nombre y deporte a las opciones ya registradas en el inventario de la API. Desde Inventario pueden dar de baja material sin borrar sus registros: la baja establece la cantidad total en cero, conserva el historial y lo oculta del catálogo de préstamos. El material se puede reactivar editándolo y asignándole una cantidad positiva. No se permite dar de baja material con préstamos activos. Desde Usuarios pueden crear cuentas `USER`, cambiar roles y activar o desactivar cuentas; desactivar conserva el historial y no elimina permanentemente los datos. Si el correo o la matrícula ya están registrados, el formulario muestra el aviso en pantalla.
+
 Para validar el proyecto:
 
 ```bash
